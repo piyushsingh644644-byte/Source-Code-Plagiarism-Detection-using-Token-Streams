@@ -12,7 +12,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Open http://localhost:5000
+Open [http://localhost:5000](https://lexguard-fu8c.onrender.com/)
 
 ## Deploy
 This is a standard Flask web app. On Render, Railway, or another Python host:
